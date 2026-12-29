@@ -114,5 +114,11 @@ Contact me through GitHub or LinkedIn for further information.
 GitHub: https://github.com/vs961546-arch
 
 ---
+## 📸 Application Screenshots
 
+### Homepage
+![Movie Recommendation Homepage](screenshots/menu.png)
+
+### Recommendation Results
+![Movie Recommendations](screenshots/.devcontainer.png)
 **Note:** This is an independently developed project. Dataset, third-party API and other asset licenses should be checked before commercial redistribution.
