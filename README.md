@@ -115,10 +115,13 @@ GitHub: https://github.com/vs961546-arch
 
 ---
 ## 📸 Application Screenshots
+## 📸 Application Screenshots
 
 ### Homepage
-![Movie Recommendation Homepage](screenshots/menu.png)
+![Homepage](screenshots/homepage.png)
 
-### Recommendation Results
-![Movie Recommendations](screenshots/.devcontainer.png)
-**Note:** This is an independently developed project. Dataset, third-party API and other asset licenses should be checked before commercial redistribution.
+### Movie Menu
+![Movie Menu](screenshots/movie-menu.png)
+
+### Recommendations
+![Recommendations](screenshots/recommendations.png)
